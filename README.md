@@ -44,8 +44,6 @@
   <img src="https://img.shields.io/badge/LangChain-%2300C7B7.svg?logo=chainlink&logoColor=white" />
   <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?logo=TensorFlow&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?logo=PyTorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-005571?logo=fastapi" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" />
 </p>
 
