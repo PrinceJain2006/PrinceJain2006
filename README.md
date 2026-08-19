@@ -46,19 +46,19 @@ I enjoy turning real-world problems into simple, useful, and data-driven solutio
 
 ## 📂 Featured Projects
 
+### 🌊 [FloodGuard AI — Agentic AI for Urban Flood Management](https://github.com/PrinceJain2006/floodguard-ai)
+
+An Agentic AI platform for predictive urban flood management, combining **Machine Learning, NLP, Generative AI, and real-time dashboards** to support flood-risk assessment and civic response.
+
+**Focus:** Machine Learning • NLP • Generative AI • AI Agents • FastAPI • Streamlit
+
+---
+
 ### 🧠 [DAa — Data Analytics & AI Utilities](https://github.com/PrinceJain2006/DAa)
 
 A practical project focused on **data analytics and AI utilities**, designed to simplify common data-related tasks.
 
 **Focus:** Data Analytics • Data Processing • AI Utilities
-
----
-
-### 🕹️ [Face Controlled Virtual Keyboard](https://github.com/PrinceJain2006/Face-Controlled-Virtual-Keyboard-)
-
-A computer vision project that explores controlling a virtual keyboard using **facial movements and expressions**.
-
-**Focus:** Computer Vision • Python • Human-Computer Interaction
 
 ---
 
@@ -75,9 +75,6 @@ A collection of experiments exploring **LLM-based applications and LangChain**.
 A collection of **Machine Learning experiments and implementations** created while learning and practicing ML concepts.
 
 **Focus:** Machine Learning • Python • Model Development
-
----
-
 ## 🎯 Currently Learning
 
 * 🧠 Advanced Machine Learning
