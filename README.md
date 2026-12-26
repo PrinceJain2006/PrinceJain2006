@@ -131,19 +131,47 @@ Exploring AI agents, workflow automation, and the concepts behind connecting AI 
 
 ---
 
-## 📈 GitHub Activity
+---
 
-[![GitHub Profile](https://github-readme-stats.vercel.app/api?username=PrinceJain2006&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/PrinceJain2006)
+## 📊 GitHub Activity Dashboard
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PrinceJain2006&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/PrinceJain2006)
+### 🐍 Contribution Journey
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrinceJain2006/PrinceJain2006/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PrinceJain2006/PrinceJain2006/output/github-snake.svg">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/PrinceJain2006/PrinceJain2006/output/github-snake.svg" width="100%">
+  </picture>
+</p>
+
+### 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-act-graph.rodriaum.com/graph?username=PrinceJain2006&theme=react-dark&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph">
+</p>
+
+### 💻 Language Distribution
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PrinceJain2006&layout=donut&theme=tokyonight&hide_border=true" height="180" alt="Top Languages">
+</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princejjain566@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-jain-753579328)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrinceJain2006)
+<p align="center">
+  <a href="mailto:princejjain566@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+  <a href="https://www.linkedin.com/in/prince-jain-753579328">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="https://github.com/PrinceJain2006">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
 
 ---
 
